@@ -86,8 +86,8 @@ const loginRef = ref(null)
 const loginType = ref('account')
 const loading =ref(false)
 const loginForm = reactive({
-  username: '',
-  password: '',
+  username: 'admin',
+  password: 'admin',
   phone: '',
   code: '',
 })
