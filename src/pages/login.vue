@@ -86,10 +86,14 @@ const loginRef = ref(null)
 const loginType = ref('account')
 const loading =ref(false)
 const loginForm = reactive({
-  username: 'admin',
-  password: 'admin',
+  username: '',
+  password: '',
   phone: '',
   code: '',
+})
+onMounted(() => {
+  loginForm.username = 'admin'
+  loginForm.password = 'admin'
 })
 
 const loginRules = {
